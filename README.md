@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hola, soy Yesid
 
-<!--
-**Yesid47dev/Yesid47dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy programador web en formación y estudiante de **DAW**.  
+Me interesa el desarrollo **full-stack**, especialmente el frontend con **Angular**.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML, CSS y JavaScript
+- Angular
+- Laravel / PHP
+- MySQL
+- Git y GitHub
+- Docker básico
+
+## 🎯 Objetivo
+
+Crear proyectos reales, mejorar como desarrollador y prepararme para trabajar en el sector tecnológico.
